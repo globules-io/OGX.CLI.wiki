@@ -31,6 +31,11 @@
       ogx delete stage MyStage
       ogx delete controller MyController
 
+### Images
+
+> To lists and link for preload your image forlder, in OGX.JS project
+
+      ogx images
 
 
 
