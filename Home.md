@@ -10,10 +10,11 @@
 ### Create
 
 > To create files and set them up in your OGX.JS project
-     ogx create view MyView
-     ogx create template MyTemplate
-     ogx create stage MyStage
-     ogx create controller MyController
+
+      ogx create view MyView
+      ogx create template MyTemplate
+      ogx create stage MyStage
+      ogx create controller MyController
 
 
 
