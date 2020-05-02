@@ -7,6 +7,12 @@
 
 ## Commands
 
+### Help
+> To display help and specific command help
+
+      ogx help
+      ogx help create
+
 ### Create
 
 > To create files and set them up in your OGX.JS project
