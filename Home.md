@@ -16,6 +16,16 @@
       ogx create stage MyStage
       ogx create controller MyController
 
+### Delete
+
+> To delete files and unset from in your OGX.JS project
+
+      ogx delete view MyView
+      ogx delete template MyTemplate
+      ogx delete stage MyStage
+      ogx delete controller MyController
+
+
 
 
 
