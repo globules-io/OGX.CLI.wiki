@@ -39,7 +39,13 @@
 
 ### Images
 
-> To lists and link for preload your image forlder, in OGX.JS project
+> To lists and link for preload your `www/img` folder, in your OGX.JS project
+
+      ogx images
+
+### sounds
+
+> To lists and link for preload your `www/snd` folder, in your OGX.JS project
 
       ogx images
 
