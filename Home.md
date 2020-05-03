@@ -42,6 +42,30 @@
 
       ogx images
 
+### Compress
+
+> Back up and compress files contained in the following folders, then links the compressed files in `index.html`
+
+     www/css/bin
+     www/css/views
+     www/css/stages
+     js/bin
+     js/views
+     js/controllers
+     js/stages
+
+### Restore
+
+> Restore files contained in the following folders, then links the uncompressed files in `index.html`
+
+     www/css/bin
+     www/css/views
+     www/css/stages
+     js/bin
+     js/views
+     js/controllers
+     js/stages
+
 
 
 
