@@ -49,10 +49,10 @@
      www/css/bin
      www/css/views
      www/css/stages
-     js/bin
-     js/views
-     js/controllers
-     js/stages
+     www/js/bin
+     www/js/views
+     www/js/controllers
+     www/js/stages
 
 ### Restore
 
@@ -61,10 +61,10 @@
      www/css/bin
      www/css/views
      www/css/stages
-     js/bin
-     js/views
-     js/controllers
-     js/stages
+     www/js/bin
+     www/js/views
+     www/js/controllers
+     www/js/stages
 
 
 
