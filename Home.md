@@ -43,11 +43,11 @@
 
       ogx images
 
-### sounds
+### Sounds
 
 > To lists and link for preload your `www/snd` folder, in your OGX.JS project
 
-      ogx images
+      ogx sounds
 
 ### Compress
 
