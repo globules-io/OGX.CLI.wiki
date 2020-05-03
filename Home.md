@@ -2,13 +2,14 @@
 
 ![alt](https://repository-images.githubusercontent.com/76366703/6b5aa000-113d-11ea-8801-2949c79dabef)
 
+## About
+> `OGX.CLI` is a command line interpreter for OGX.JS. Upon installation, it will download the latest version of OGX.JS. Then, it allows you to create views, templates, controllers and stages and automatically create the files for you and add them to the `app.json` file and/or index.html in the `www` folder. Also, you can auto compress and restore css and js files and take care of the linking. **This CLI is for OGX.JS version 1.1 (not compatible with 1.0)**
+
 ## Install
 
       npm init
       npm -i @globules-io/ogx.cli -g
 
-## About
-> `OGX.CLI` is a command line interpreter for OGX.JS. Upon installation, it will download the latest version of OGX.JS. Then, it allows you to create views, templates, controllers and stages and automatically create the files for you and add them to the `app.json` file and/or index.html in the `www` folder. Also, you can auto compress and restore css and js files and take care of the linking.
 
 ## Commands
 
