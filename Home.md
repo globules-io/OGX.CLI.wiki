@@ -39,19 +39,19 @@
 
 ### Images
 
-> To list all image files present in your `www/img` folder, and link them in the `preload` tag of app.json
+> To list all image files present in your `www/img` folder, and link them in the `preload` tag of `app.json`
 
       ogx images
 
 ### Sounds
 
-> To list all sound files present in your `www/snd` folder, and link them in the `preload` tag of app.json
+> To list all sound files present in your `www/snd` folder, and link them in the `preload` tag of `app.json`
 
       ogx sounds
 
 ### Jsons
 
-> To list all json files present in your `www/json` folder, and link them in the `preload` tag of app.json
+> To list all json files present in your `www/json` folder, and link them in the `preload` tag of `app.json`
 
       ogx jsons
 
